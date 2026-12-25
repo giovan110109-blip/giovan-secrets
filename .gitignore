@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+*.secret
+credentials.json
+secrets.local.*
+bao-data/
+data/
+node_modules/
+dist/
+.DS_Store
